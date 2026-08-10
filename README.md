@@ -1,1 +1,1 @@
-# Wambere Slack Bot
+# Wambere Bot
